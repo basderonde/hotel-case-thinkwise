@@ -1,0 +1,28 @@
+# Word documents
+*.doc
+*.docx
+*.docm
+*.dot
+*.dotx
+
+# Excel spreadsheets
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.csv
+
+# PowerPoint presentations
+*.ppt
+*.pptx
+*.pptm
+
+# PDF documents
+*.pdf
+
+# Other documents
+*.rtf
+*.odt
+*.ods
+*.odp
+*.txt
